@@ -283,8 +283,6 @@ below. A level **2** player can execute level **2**, **1** and **0** commands, a
 
         *Usage*: `!reload <plugin>`
 
-    *   **`!reload_config`** (alternatively `!reloadconfig`) from *plugin_manager*
-
     *   **`!exec`** (alternatively `!pyexec`) from *raw*
 
         *Usage*: `!exec <python_code>`
