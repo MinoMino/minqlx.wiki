@@ -4,7 +4,7 @@ The instructions are pretty similar to Debian's, but you'll want to copy the lin
 If you get `unrecognized command line option ‘-fstack-protector-strong’` when you try to install pyzmq, it means you need to install GCC 4.9. Here's an e-mail with instructions on how to fix it that I wrote to someone that had the same issue:
 
 ```
-I'm guessing that's Ubuntu 14.04 or something? In any case, you need GCC 4.9 to compile that dependency. The first answer here tells you how to install it on 14.04, but you still need to link x86_64-linux-gnu-gcc and x86_64-linux-gnu-g++ to the new ones.
+I'm guessing that's Ubuntu 14.04 or something? In any case, you need GCC 4.9 to compile that dependency. The first answer here [https://askubuntu.com/questions/466651/how-do-i-use-the-latest-gcc-4-9-on-ubuntu-14-04] tells you how to install it on 14.04, but you still need to link x86_64-linux-gnu-gcc and x86_64-linux-gnu-g++ to the new ones.
 
 So, after installing GCC 4.9, do:
 
