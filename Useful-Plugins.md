@@ -5,3 +5,5 @@ The minqlx-plugins repository only contains plugins maintained by Mino, but ther
 - [branding.py - brands your server with custom text at map loading screen/scoreboard.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/branding.py)
 - [custom_votes.py - adds extra vote functionality to your servers.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)
 - [votemanager.py - allow minqlx perm3 players to force a vote with a second press of F1/F2.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votemanager.py)
+- [votestats.py - removes voter anonymity and displays useful map-changing messages for those who missed the vote.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votestats.py)
+- [aliases.py - display a list of names a player has played under on the current server.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/aliases.py)
