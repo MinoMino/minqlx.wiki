@@ -10,3 +10,4 @@ The minqlx-plugins repository only contains plugins maintained by Mino, but ther
 - [pummel.py - adds a Player vs Player tally of successful gauntlet frags](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)
 - [queue.py - adds a queue-system to your servers](https://github.com/mattiZed/minqlx-plugins/blob/master/queue.py)
 - [uneventeams.py - punishes the player with the least amount of playtime on the bigger team](https://github.com/mattiZed/minqlx-plugins/blob/master/uneventeams.py)
+- [cleverbot.py - talk to cleverbot using !chat and it will respond](https://github.com/cstewart90/minqlx-plugins/blob/master/cleverbot.py)
