@@ -10,7 +10,7 @@ The minqlx-plugins repository only contains plugins maintained by Mino, but ther
 - [intermission.py - triggers a sound/music at each game end.](https://github.com/roasticle/minqlx-plugins)
 - [intermission.py - Loops over a list of music, playing one every match end.](https://github.com/dsverdlo/minqlx-plugins/blob/master/intermission.py)
 - [ips.py - display a list of IP addresses a player has connected with on the current server.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ips.py)
- - [midair.py - ranks rocket midair kills, "Holy shit" announcer on every midair frag that meets criteria.] (https://github.com/x0rnn/minqlx-plugins/blob/master/midair.py)
+- [midair.py - ranks rocket midair kills, "Holy shit" announcer on every midair frag that meets criteria.] (https://github.com/x0rnn/minqlx-plugins/blob/master/midair.py)
 - [midair_only.py - as above, but changes the gameplay into a rockets-only mode where only midair rockets can kill.](https://github.com/x0rnn/minqlx-plugins/blob/master/midair_only.py)
 - [mybalance.py - Adds ELO-restrictions and spec/slay options for uneven teams](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)
 - [myban.py - Allows you to ban players by name](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)
