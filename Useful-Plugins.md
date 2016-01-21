@@ -4,3 +4,4 @@ The minqlx-plugins repository only contains plugins maintained by Mino, but ther
 - [intermission.py - triggers a sound/music at each game end.](https://github.com/roasticle/minqlx-plugins)
 - [branding.py - brands your server with custom text at map loading screen/scoreboard.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/branding.py)
 - [custom_votes.py - adds extra vote functionality to your servers.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)
+- [votemanager.py - allow minqlx perm3 players to force a vote with a second press of F1/F2.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votemanager.py)
