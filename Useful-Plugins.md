@@ -7,3 +7,6 @@ The minqlx-plugins repository only contains plugins maintained by Mino, but ther
 - [votemanager.py - allow minqlx perm3 players to force a vote with a second press of F1/F2.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votemanager.py)
 - [votestats.py - removes voter anonymity and displays useful map-changing messages for those who missed the vote.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votestats.py)
 - [aliases.py - display a list of names a player has played under on the current server.](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/aliases.py)
+- [pummel.py - adds a Player vs Player tally of successful gauntlet frags](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)
+- [queue.py - adds a queue-system to your servers](https://github.com/mattiZed/minqlx-plugins/blob/master/queue.py)
+- [uneventeams.py - punishes the player with the least amount of playtime on the bigger team](https://github.com/mattiZed/minqlx-plugins/blob/master/uneventeams.py)
