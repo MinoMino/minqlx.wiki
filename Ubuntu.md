@@ -1,17 +1,13 @@
-# Ubuntu 14.04
-The instructions are pretty similar to Debian's, but you'll want to copy the line that adds the main repo in `sources.list` and replace `trusty` with `wily`. This will add 15.10's repo. Don't forget to remove it after installing Python 3.5.
-
-If you get `unrecognized command line option ‘-fstack-protector-strong’` when you try to install pyzmq, it means you need to install GCC 4.9. Here's an e-mail with instructions on how to fix it that I wrote to someone that had the same issue:
-
+# Ubuntu 14.04 and 15.04
+For these two versions, you can add a fairly reputable PPA that maintains Python 3.5 builds with the following commands:
 ```
-I'm guessing that's Ubuntu 14.04 or something? In any case, you need GCC 4.9 to compile that dependency. The first answer here [https://askubuntu.com/questions/466651/how-do-i-use-the-latest-gcc-4-9-on-ubuntu-14-04] tells you how to install it on 14.04, but you still need to link x86_64-linux-gnu-gcc and x86_64-linux-gnu-g++ to the new ones.
-
-So, after installing GCC 4.9, do:
-
-which x86_64-linux-gnu-gcc (to get the path)
-mv /path/to/x86_64-linux-gnu-gcc /path/to/x86_64-linux-gnu-gcc-4.8 (replace /path/to with the path you got earlier)
-which gcc
-ln -s /path/to/gcc /path/to/x86_64-linux-gnu-gcc
-
-Then do the exact same thing, but with x86_64-linux-gnu-g++ and g++. It should compile after that.
+sudo add-apt-repository ppa:fkrull/deadsnakes
+sudo add-apt update
 ```
+
+After that you can go ahead and follow the instructions for Debian, but just ignore the parts about editing `sources.list` and references to `sid`, since that's Debian-specific.
+
+**NOTE**: The deadsnakes PPA is not official and is instead maintained by a third-party. It is, however, quite reputable, so I wouldn't worry about it having malware or anything like that. An alternative is to use wily's repository to install the official `python3.5` package, but that could lead to dependency issues later down the line, so I would not recommend it. If you know what you're doing, you can also just compile Python from source. It's also possible to modify minqlx to use 3.4 instead (nothing earlier than that, though), but I can't guarantee you that it will be supported forever.
+
+# Ubuntu 15.10
+This version has an official package for Python 3.5, so it's probably the easiest of all popular distros to install minqlx on. Just go ahead and follow the instructions for Debian, but just ignore the parts about editing `sources.list` and references to `sid`, since that's Debian-specific.
