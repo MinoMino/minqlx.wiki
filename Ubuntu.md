@@ -2,7 +2,6 @@
 For these two versions, you can add a fairly reputable PPA that maintains Python 3.5 builds with the following commands:
 ```
 sudo add-apt-repository ppa:fkrull/deadsnakes
-sudo add-apt update
 ```
 
 After that you can go ahead and follow the instructions for Debian, but just ignore the parts about editing `sources.list` and references to `sid`, since that's Debian-specific.
