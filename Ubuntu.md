@@ -1,5 +1,5 @@
 # Ubuntu 14.04 and 15.04
-For these two versions, you can add a fairly reputable PPA that maintains Python 3.5 builds with the following commands:
+For these two versions, you can add a fairly reputable PPA that maintains Python 3.5 builds with the following command:
 ```
 sudo add-apt-repository ppa:fkrull/deadsnakes
 ```
