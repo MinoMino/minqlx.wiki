@@ -10,6 +10,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`anti_rape`](https://github.com/dsverdlo/minqlx-plugins/blob/master/anti_rape.py)|Detects 'rapers' in team-games and gives them appropriate handicaps.|iouonegirl
 [`autospec`](https://github.com/dsverdlo/minqlx-plugins/blob/master/autospec.py)|Detects uneven teams and places person who joined last in spec.|iouonegirl
 [`branding`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/branding.py)|Brands your server with custom text at map loading screen/scoreboard.|tjone270
+[`changemap`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/changemap.py)|Changes the map when no-one's connected to the server.|tjone270
 [`checkplayers`](https://github.com/x0rnn/minqlx-plugins/blob/master/checkplayers.py)|List all players with permission>1, banned, leaver-banned, leaver-warned, and silenced players.|x0rnn
 [`cleverbot`](https://github.com/cstewart90/minqlx-plugins/blob/master/cleverbot.py)|Talk to cleverbot using !chat and it will respond.|kanzo
 [`centerprint`](https://github.com/dsverdlo/minqlx-plugins/blob/master/centerprint.py)|Broadcast important messages on player's screens. Toggle a 'last enemy standing' message.|iouonegirl
@@ -24,6 +25,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO-restrictions and spec/slay options for uneven teams.|iouonegirl
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
+[`pingspec`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/pingspec.py)|Moves a player to spec when their ping exceeds a set limit.|tjone270
 [`player_info`](https://github.com/dsverdlo/minqlx-plugins/blob/master/player_info.py)|Display info about players. Show info of people 'below' scoreboard.|iouonegirl
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
 [`queue`](https://github.com/mattiZed/minqlx-plugins/blob/master/queue.py)|Adds a queue-system to your servers.|mattiZed
