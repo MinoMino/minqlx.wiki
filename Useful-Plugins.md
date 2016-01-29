@@ -6,6 +6,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 ### Plugins
 | Name | Description | Author |
 | ---- | :---------: | :----- |
+[`afk`](https://github.com/dsverdlo/minqlx-plugins/blob/master/afk.py)|Detect AFK people and place them in spectator (after a warning).|iouonegirl
 [`aliases`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/aliases.py)|Display a list of names a player has played under on the current server.|tjone270
 [`anti_rape`](https://github.com/dsverdlo/minqlx-plugins/blob/master/anti_rape.py)|Detects 'rapers' in team-games and gives them appropriate handicaps.|iouonegirl
 [`autospec`](https://github.com/dsverdlo/minqlx-plugins/blob/master/autospec.py)|Detects uneven teams and places person who joined last in spec.|iouonegirl
