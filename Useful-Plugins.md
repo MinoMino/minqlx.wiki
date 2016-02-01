@@ -29,6 +29,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`pingspec`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/pingspec.py)|Moves a player to spec when their ping exceeds a set limit.|tjone270
 [`player_info`](https://github.com/dsverdlo/minqlx-plugins/blob/master/player_info.py)|Display info about players. Show info of people 'below' scoreboard.|iouonegirl
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
+[`q3resolver`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/q3resolver.py)|Allows players to /cv map q3dm6/other Q3 map names, and resolves them to QL map names.|tjone270
 [`queue`](https://github.com/mattiZed/minqlx-plugins/blob/master/queue.py)|Adds a queue-system to your servers.|mattiZed
 [`quiet`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/quiet.py)|Prevents players from using /say, /say_team or /tell during matches.|tjone270
 [`railable`](https://github.com/dsverdlo/minqlx-plugins/blob/master/railable.py)|Possibility to show a customizable message on your screen when your health drops below railable.|iouonegirl
