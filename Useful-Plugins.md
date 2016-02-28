@@ -23,7 +23,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`locations`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/locations.py)|Geo-locate connected players based off of player IP addresses.|tjone270
 [`midair`] (https://github.com/x0rnn/minqlx-plugins/blob/master/midair.py)|Ranks rocket midair kills, "Holy shit" announcer on every midair frag that meets criteria.|x0rnn
 [`midair_only`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair_only.py)|As above, but changes the gameplay into a rockets-only mode where only midair rockets can kill.|x0rnn
-[`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO-restrictions and spec/slay options for uneven teams.|iouonegirl
+[`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO-restrictions and spec/slay options for uneven teams. Optional ready-up reminders.|iouonegirl
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
 [`pingspec`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/beta/pingspec.py)|Moves a player to spec when their ping exceeds a set limit.|tjone270
