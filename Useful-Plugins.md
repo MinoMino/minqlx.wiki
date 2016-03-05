@@ -36,7 +36,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`referee`](https://github.com/x0rnn/minqlx-plugins/blob/master/referee.py)|Gives referee status to somebody with the password, or one that has been voted referee.|x0rnn
 [`ratinglimiter`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ratinglimiter.py)|Prevents players with glicko above/below set limits from playing on the server.|tjone270
 [`slaphappy`](https://github.com/roasticle/minqlx-plugins/blob/master/slaphappy.py)|Spam slap pesky players!|roast
-[`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate sentences, look up normal and urban definitions.|iouonegirl
+[`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Look up normal and urban definitions. (Translations broken atm)|iouonegirl
 [`uneventeams`](https://github.com/mattiZed/minqlx-plugins/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team.|mattiZed
 [`vote`](https://github.com/x0rnn/minqlx-plugins/blob/master/vote.py)|Adds some more callvotes, such as PQL/VQL, LG damage 6/7, etc. Tailored more for duel.|x0rnn
 [`votemanager`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votemanager.py)|Allow minqlx perm3 players to force a vote with a second press of F1/F2.|tjone270
