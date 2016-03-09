@@ -15,6 +15,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`checkplayers`](https://github.com/x0rnn/minqlx-plugins/blob/master/checkplayers.py)|List all players with permission>1, banned, leaver-banned, leaver-warned, and silenced players.|x0rnn
 [`cleverbot`](https://github.com/cstewart90/minqlx-plugins/blob/master/cleverbot.py)|Talk to cleverbot using !chat and it will respond.|kanzo
 [`centerprint`](https://github.com/dsverdlo/minqlx-plugins/blob/master/centerprint.py)|Broadcast important messages on player's screens. Toggle a 'last enemy standing' message.|iouonegirl
+[`commlink`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/commlink.py)|Provides an inter-server communication system for a group of servers.|tjone270
 [`custom_votes`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)|Adds extra vote functionality to your servers.|tjone270
 [`disable_votes`](https://github.com/dsverdlo/minqlx-plugins/blob/master/disable_votes.py)|Disable votes during a match.|iouonegirl
 [`intermission`](https://github.com/roasticle/minqlx-plugins/blob/master/intermission.py)|Triggers a sound/music at each game end.|roast
