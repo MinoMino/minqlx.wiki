@@ -45,4 +45,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`warn`](https://github.com/x0rnn/minqlx-plugins/blob/master/warn.py)|Warn a player for misbehaving. X strikes and you're out (banned)!|x0rnn
 
 ### Got a problem with a plugin here?
-You can often find the authors of these plugins on [#minqlbot @ Quakenet](http://webchat.quakenet.org/?channels=minqlbot), but you can also open an issue on their repository if you have a Github account.
+You can often find the authors of these plugins on [#minqlbot @ Quakenet](http://webchat.quakenet.org/?channels=minqlbot), but you can also open an issue on their repository if you have a GitHub account.
+
+### Notes from the authors:
+_tjone270_: Full documentation for my plugins, including usage, command explanations and CVAR instructions is located [here](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/README.md).
