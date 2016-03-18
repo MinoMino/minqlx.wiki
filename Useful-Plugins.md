@@ -18,6 +18,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`commlink`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/commlink.py)|Provides an inter-server communication system for a group of servers.|tjone270
 [`custom_votes`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)|Adds extra vote functionality to your servers.|tjone270
 [`disable_votes`](https://github.com/dsverdlo/minqlx-plugins/blob/master/disable_votes.py)|Disable votes during a match.|iouonegirl
+[`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherfucker, do you speak it?|x0rnn
 [`intermission`](https://github.com/roasticle/minqlx-plugins/blob/master/intermission.py)|Triggers a sound/music at each game end.|roast
 [`intermission`](https://github.com/dsverdlo/minqlx-plugins/blob/master/intermission.py)|Loops over a list of music, playing one every match end.|iouonegirl
 [`ips`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ips.py)|Display a list of IP addresses a player has connected with on the current server.|tjone270
