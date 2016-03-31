@@ -11,10 +11,10 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`anti_rape`](https://github.com/dsverdlo/minqlx-plugins/blob/master/anti_rape.py)|Detects 'rapers' in team-games and gives them appropriate handicaps.|iouonegirl
 [`autospec`](https://github.com/dsverdlo/minqlx-plugins/blob/master/autospec.py)|Detects uneven teams and places person who joined last in spec.|iouonegirl
 [`branding`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/branding.py)|Brands your server with custom text at map loading screen/scoreboard.|tjone270
+[`centerprint`](https://github.com/dsverdlo/minqlx-plugins/blob/master/centerprint.py)|Broadcast important messages on player's screens. Toggle a 'last enemy standing' message.|iouonegirl
 [`changemap`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/changemap.py)|Changes the map when no-one's connected to the server.|tjone270
 [`checkplayers`](https://github.com/x0rnn/minqlx-plugins/blob/master/checkplayers.py)|List all players with permission>1, banned, leaver-banned, leaver-warned, and silenced players.|x0rnn
 [`cleverbot`](https://github.com/cstewart90/minqlx-plugins/blob/master/cleverbot.py)|Talk to cleverbot using !chat and it will respond.|kanzo
-[`centerprint`](https://github.com/dsverdlo/minqlx-plugins/blob/master/centerprint.py)|Broadcast important messages on player's screens. Toggle a 'last enemy standing' message.|iouonegirl
 [`commlink`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/commlink.py)|Provides an inter-server communication system for a group of servers.|tjone270
 [`custom_votes`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)|Adds extra vote functionality to your servers.|tjone270
 [`disable_votes`](https://github.com/dsverdlo/minqlx-plugins/blob/master/disable_votes.py)|Disable votes during a match.|iouonegirl
@@ -36,8 +36,8 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`queue`](https://github.com/mattiZed/minqlx-plugins/blob/master/queue.py)|Adds a queue-system to your servers.|mattiZed
 [`quiet`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/quiet.py)|Prevents players from using /say, /say_team or /tell during matches.|tjone270
 [`railable`](https://github.com/dsverdlo/minqlx-plugins/blob/master/railable.py)|Possibility to show a customizable message on your screen when your health drops below railable.|iouonegirl
-[`referee`](https://github.com/x0rnn/minqlx-plugins/blob/master/referee.py)|Gives referee status to somebody with the password, or one that has been voted referee.|x0rnn
 [`ratinglimiter`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ratinglimiter.py)|Prevents players with glicko above/below set limits from playing on the server.|tjone270
+[`referee`](https://github.com/x0rnn/minqlx-plugins/blob/master/referee.py)|Gives referee status to somebody with the password, or one that has been voted referee.|x0rnn
 [`slaphappy`](https://github.com/roasticle/minqlx-plugins/blob/master/slaphappy.py)|Spam slap pesky players!|roast
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Look up normal and urban definitions. (Translations broken atm)|iouonegirl
 [`uneventeams`](https://github.com/mattiZed/minqlx-plugins/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team.|mattiZed
