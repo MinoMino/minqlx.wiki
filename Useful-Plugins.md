@@ -17,6 +17,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`cleverbot`](https://github.com/cstewart90/minqlx-plugins/blob/master/cleverbot.py)|Talk to cleverbot using !chat and it will respond.|kanzo
 [`commlink`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/commlink.py)|Provides an inter-server communication system for a group of servers.|tjone270
 [`custom_votes`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)|Adds extra vote functionality to your servers.|tjone270
+[`disable_commands`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/disabled_commands.py)|Disable commands and display a message when a disabled command is run.|tjone270
 [`disable_votes`](https://github.com/dsverdlo/minqlx-plugins/blob/master/disable_votes.py)|Disable votes during a match.|iouonegirl
 [`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherfucker, do you speak it?|x0rnn
 [`gauntonly`](https://github.com/dsverdlo/minqlx-plugins/blob/master/gauntonly.py)|If a CA round goes to 1vX, gauntlet-only mode is activated.|iouonegirl
