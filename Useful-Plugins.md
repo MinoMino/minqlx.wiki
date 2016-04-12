@@ -39,7 +39,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`railable`](https://github.com/dsverdlo/minqlx-plugins/blob/master/railable.py)|Possibility to show a customizable message on your screen when your health drops below railable.|iouonegirl
 [`ratinglimiter`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ratinglimiter.py)|Prevents players with glicko above/below set limits from playing on the server.|tjone270
 [`referee`](https://github.com/x0rnn/minqlx-plugins/blob/master/referee.py)|Gives referee status to somebody with the password, or one that has been voted referee.|x0rnn
-[`servers`](https://github.com/cstewart90/minqlx-plugins/servers.py)|Adds !servers command which shows status of servers.|kanzo
+[`servers`](https://github.com/cstewart90/minqlx-plugins/blob/master/servers.py)|Adds !servers command which shows status of servers.|kanzo
 [`slaphappy`](https://github.com/roasticle/minqlx-plugins/blob/master/slaphappy.py)|Spam slap pesky players!|roast
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Look up normal and urban definitions. (Translations broken atm)|iouonegirl
 [`uneventeams`](https://github.com/mattiZed/minqlx-plugins/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team.|mattiZed
