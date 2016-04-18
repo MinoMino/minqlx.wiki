@@ -22,7 +22,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherfucker, do you speak it?|x0rnn
 [`gauntonly`](https://github.com/dsverdlo/minqlx-plugins/blob/master/gauntonly.py)|If a CA round goes to 1vX, gauntlet-only mode is activated.|iouonegirl
 [`intermission`](https://github.com/roasticle/minqlx-plugins/blob/master/intermission.py)|Triggers a sound/music at each game end.|roast
-[`intermissionlist`](https://github.com/dsverdlo/minqlx-plugins/blob/master/intermissionlist.py)|Loops over a list of music, playing one every match end.|iouonegirl
+[`intermissionlist`](https://github.com/dsverdlo/minqlx-plugins/blob/master/intermission.py)|Loops over a list of music, playing one every match end.|iouonegirl
 [`ips`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ips.py)|Display a list of IP addresses a player has connected with on the current server.|tjone270
 [`locations`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/locations.py)|Geo-locate connected players based off of player IP addresses.|tjone270
 [`midair`] (https://github.com/x0rnn/minqlx-plugins/blob/master/midair.py)|Ranks rocket midair kills, "Holy shit" announcer on every midair frag that meets criteria.|x0rnn
