@@ -10,7 +10,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`aliases`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/aliases.py)|Display a list of names a player has played under on the current server.|tjone270
 [`anti_rape`](https://github.com/dsverdlo/minqlx-plugins/blob/master/anti_rape.py)|Detects 'rapers' in team-games and gives them appropriate handicaps.|iouonegirl
 [`autospec`](https://github.com/dsverdlo/minqlx-plugins/blob/master/autospec.py)|Detects uneven teams and places person who joined last in spec.|iouonegirl
-[`bot_antispec`](https://github.com/roasticle/minqlx-plugins/blob/master/bot_antispec.py)|fixes bug with bot_minplayers and teamsizes lower than player limit that causes bots to spec (kicks them)|roast
+[`bot_antispec`](https://github.com/roasticle/minqlx-plugins/blob/master/bot_antispec.py)|Fixes bug with bot_minplayers and teamsizes lower than player limit that causes bots to spec (kicks them)|roast
 [`branding`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/branding.py)|Brands your server with custom text at map loading screen/scoreboard.|tjone270
 [`centerprint`](https://github.com/dsverdlo/minqlx-plugins/blob/master/centerprint.py)|Broadcast important messages on player's screens. Toggle a 'last enemy standing' message.|iouonegirl
 [`changemap`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/changemap.py)|Changes the map when no-one's connected to the server.|tjone270
