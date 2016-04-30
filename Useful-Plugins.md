@@ -31,6 +31,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO-restrictions and spec/slay options for uneven teams. Now works for all gametypes! Ready-up reminders.|iouonegirl
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
+[`nextmap`](https://github.com/roasticle/minqlx-plugins/blob/master/nextmap.py)|Announce nextmap and fix nextmap repeats.|roast
 [`pingspec`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/beta/pingspec.py)|Moves a player to spec when their ping exceeds a set limit.|tjone270
 [`player_info`](https://github.com/dsverdlo/minqlx-plugins/blob/master/player_info.py)|Display info about players. Show info of people 'below' scoreboard.|iouonegirl
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
