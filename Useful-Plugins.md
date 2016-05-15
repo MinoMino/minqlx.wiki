@@ -35,7 +35,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`nextmap`](https://github.com/roasticle/minqlx-plugins/blob/master/nextmap.py)|Announce nextmap and fix nextmap repeats.|roast
 [`pingspec`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/beta/pingspec.py)|Moves a player to spec when their ping exceeds a set limit.|tjone270
 [`player_info`](https://github.com/dsverdlo/minqlx-plugins/blob/master/player_info.py)|Display info about players. Show info of people 'below' scoreboard.|iouonegirl
-[`plugin_updater`](https://raw.githubusercontent.com/roasticle/minqlx-plugins/master/plugin_updater.py)|Update plugins with support manually or automatically.|roast
+[`plugin_updater`](https://github.com/roasticle/minqlx-plugins/blob/master/plugin_updater.py)|Update plugins with support manually or automatically.|roast
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
 [`q3resolver`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/q3resolver.py)|Allows players to /cv map q3dm6/other Q3 map names, and resolves them to QL map names.|tjone270
 [`queue`](https://github.com/mattiZed/minqlx-plugins/blob/master/queue.py)|Adds a queue-system to your servers.|mattiZed
