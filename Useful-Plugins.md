@@ -27,14 +27,13 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`intermission`](https://github.com/roasticle/minqlx-plugins/blob/master/intermission.py)|Triggers a sound/music at each game end.|roast
 [`intermissionlist`](https://github.com/dsverdlo/minqlx-plugins/blob/master/intermission.py)|Loops over a list of music, playing one every match end.|iouonegirl
 [`ips`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ips.py)|Display a list of IP addresses a player has connected with on the current server.|tjone270
-[`locations`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/locations.py)|Geo-locate connected players based off of player IP addresses.|tjone270
 [`midair`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair.py)|Ranks rocket midair kills, "Holy shit" announcer on every midair frag that meets criteria.|x0rnn
 [`midair_only`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair_only.py)|As above, but changes the gameplay into a rockets-only mode where only midair rockets can kill.|x0rnn
 [`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO/GLICKO-restrictions and spec/slay options for uneven teams. Now works for all gametypes! Shows Ready-up reminders! Autoshuffle + balance option.|iouonegirl
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
 [`nextmap`](https://github.com/roasticle/minqlx-plugins/blob/master/nextmap.py)|Announce nextmap and fix nextmap repeats.|roast
-[`pingspec`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/beta/pingspec.py)|Moves a player to spec when their ping exceeds a set limit.|tjone270
+[`onjoin`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/onjoin.py)|Displays a saved message from a player when they connect to a server.|tjone270
 [`player_info`](https://github.com/dsverdlo/minqlx-plugins/blob/master/player_info.py)|Display info about players. Show info of people 'below' scoreboard.|iouonegirl
 [`plugin_updater`](https://github.com/roasticle/minqlx-plugins/blob/master/plugin_updater.py)|Update plugins with support manually or automatically.|roast
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
