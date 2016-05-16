@@ -9,6 +9,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`afk`](https://github.com/dsverdlo/minqlx-plugins/blob/master/afk.py)|Detect AFK people and place them in spectator (after a warning).|iouonegirl
 [`aliases`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/aliases.py)|Display a list of names a player has played under on the current server.|tjone270
 [`anti_rape`](https://github.com/dsverdlo/minqlx-plugins/blob/master/anti_rape.py)|Detects 'rapers' in team-games and gives them appropriate handicaps.|iouonegirl
+[`autorestart`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/autorestart.py)|Automatically restart a server at a certain time if no-one's connected.|tjone270
 [`autospec`](https://github.com/dsverdlo/minqlx-plugins/blob/master/autospec.py)|Detects uneven teams and places person who joined last in spec.|iouonegirl
 [`bot_antispec`](https://github.com/roasticle/minqlx-plugins/blob/master/bot_antispec.py)|fixes bug with bot_minplayers and teamsizes lower than player limit that causes bots to spec (kicks them)|roast
 [`branding`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/branding.py)|Brands your server with custom text at map loading screen/scoreboard.|tjone270
