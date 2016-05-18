@@ -59,3 +59,5 @@ You can often find the authors of these plugins on [#minqlbot @ Quakenet](http:/
 
 ### Notes from the authors:
 _tjone270_: Full documentation for my plugins, including usage, command explanations and CVAR instructions is located [here](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/README.md).
+
+roast: For plugin_updater support, plugin authors add: eg - self.plugin_updater_url = "https://raw.githubusercontent.com/roasticle/minqlx-plugins/master/bot_antispec.py" to your init (this must be a raw py link!)
