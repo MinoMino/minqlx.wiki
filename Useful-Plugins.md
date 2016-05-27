@@ -16,7 +16,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`centerprint`](https://github.com/dsverdlo/minqlx-plugins/blob/master/centerprint.py)|Broadcast important messages on player's screens. Toggle a 'last enemy standing' message.|iouonegirl
 [`changemap`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/changemap.py)|Changes the map when no-one's connected to the server.|tjone270
 [`checkplayers`](https://github.com/x0rnn/minqlx-plugins/blob/master/checkplayers.py)|List all players with permission>=1, banned, leaver-banned, leaver-warned, and silenced players.|x0rnn
-[`checkplayers`](https://github.com/cstewart90/minqlx-plugins/blob/master/checkplayers.py)|Based on x0rnn's checkplayers but completely rewritten to use scan_iter and output as a table. Also fixes player disconnect on large output and irc flooding and other issues.|kanzo
+[`checkplayers`](https://github.com/cstewart90/minqlx-plugins/blob/master/checkplayers.py)|Based on x0rnn's checkplayers but completely rewritten to use scan_iter and output as a table. Also fixes player disconnect on large output, irc flooding and other issues.|kanzo
 [`cleverbot`](https://github.com/cstewart90/minqlx-plugins/blob/master/cleverbot.py)|Talk to cleverbot using !chat and it will respond.|kanzo
 [`commlink`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/commlink.py)|Provides an inter-server communication system for a group of servers.|tjone270
 [`custom_votes`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)|Adds extra vote functionality to your servers.|tjone270
