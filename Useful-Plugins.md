@@ -15,14 +15,14 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`branding`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/branding.py)|Brands your server with custom text at map loading screen/scoreboard.|tjone270
 [`centerprint`](https://github.com/dsverdlo/minqlx-plugins/blob/master/centerprint.py)|Broadcast important messages on player's screens. Toggle a 'last enemy standing' message.|iouonegirl
 [`changemap`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/changemap.py)|Changes the map when no-one's connected to the server.|tjone270
-[`checkplayers`](https://github.com/x0rnn/minqlx-plugins/blob/master/checkplayers.py)|List all players with permission>=1, banned, leaver-banned, leaver-warned, and silenced players.|x0rnn
+[`checkplayers`](https://github.com/x0rnn/minqlx-plugins/blob/master/checkplayers.py)|List all players with permission>=1, banned, leaver-banned, leaver-warned, and silenced players. Note: please use kanzo's version.|x0rnn
 [`checkplayers`](https://github.com/cstewart90/minqlx-plugins/blob/master/checkplayers.py)|Based on x0rnn's checkplayers but completely rewritten to use scan_iter and output as a table. Also fixes player disconnect on large output, irc flooding and other issues.|kanzo
 [`cleverbot`](https://github.com/cstewart90/minqlx-plugins/blob/master/cleverbot.py)|Talk to cleverbot using !chat and it will respond.|kanzo
 [`commlink`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/commlink.py)|Provides an inter-server communication system for a group of servers.|tjone270
 [`custom_votes`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)|Adds extra vote functionality to your servers.|tjone270
 [`disable_commands`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/disabled_commands.py)|Disable commands and display a message when a disabled command is run.|tjone270
 [`disable_votes`](https://github.com/dsverdlo/minqlx-plugins/blob/master/disable_votes.py)|Disable votes during a match.|iouonegirl
-[`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherfucker, do you speak it?|x0rnn
+[`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherf*cker, do you speak it? (also added "Denied!" from Q3.|x0rnn
 [`funlimit`](https://github.com/dsverdlo/minqlx-plugins/blob/master/funlimit.py)|Automatically disables fun(.py) sounds during a match/rounds.|iouonegirl
 [`gauntonly`](https://github.com/dsverdlo/minqlx-plugins/blob/master/gauntonly.py)|If a CA round goes to 1vX, gauntlet-only mode is activated.|iouonegirl
 [`intermission`](https://github.com/roasticle/minqlx-plugins/blob/master/intermission.py)|Triggers a sound/music at each game end.|roast
