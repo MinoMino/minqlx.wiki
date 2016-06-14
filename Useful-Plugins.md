@@ -37,7 +37,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
 [`nextmap`](https://github.com/roasticle/minqlx-plugins/blob/master/nextmap.py)|Announce nextmap and fix nextmap repeats.|roast
 [`onjoin`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/onjoin.py)|Displays a saved message from a player when they connect to a server.|tjone270
-[`player_info`](https://github.com/dsverdlo/minqlx-plugins/blob/master/player_info.py)|Display info about players. Show info of people 'below' scoreboard.|iouonegirl
+[`player_info`](https://github.com/dsverdlo/minqlx-plugins/blob/master/player_info.py)|Displays info about players (optional upon connect). Show stats of people 'below' the scoreboard in large matches. Warn/ban players with deactivated qlstats accounts.|iouonegirl
 [`plugin_updater`](https://github.com/roasticle/minqlx-plugins/blob/master/plugin_updater.py)|Update plugins with support manually or automatically.|roast
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
 [`q3resolver`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/q3resolver.py)|Allows players to /cv map q3dm6/other Q3 map names, and resolves them to QL map names.|tjone270
@@ -49,7 +49,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`servers`](https://github.com/cstewart90/minqlx-plugins/blob/master/servers.py)|Adds !servers command which shows status of servers.|kanzo
 [`slaphappy`](https://github.com/roasticle/minqlx-plugins/blob/master/slaphappy.py)|Spam slap pesky players!|roast
 [`specs`](https://github.com/x0rnn/minqlx-plugins/blob/master/specs.py)|List players spectating you.|x0rnn
-[`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Look up normal and urban definitions.|iouonegirl
+[`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Also looks up urban definitions.|iouonegirl
 [`uneventeams`](https://github.com/mattiZed/minqlx-plugins/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team.|mattiZed
 [`vote`](https://github.com/x0rnn/minqlx-plugins/blob/master/vote.py)|Adds some more callvotes, such as PQL/VQL, LG damage 6/7, etc. Tailored more for duel.|x0rnn
 [`votemanager`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votemanager.py)|Allow minqlx perm3 players to force a vote with a second press of F1/F2.|tjone270
