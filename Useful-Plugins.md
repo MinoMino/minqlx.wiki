@@ -23,7 +23,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`disable_commands`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/disabled_commands.py)|Disable commands and display a message when a disabled command is run.|tjone270
 [`disable_votes`](https://github.com/dsverdlo/minqlx-plugins/blob/master/disable_votes.py)|Disable votes during a match.|iouonegirl
 [`dynamicip`](https://github.com/em92/dynamicip/blob/master/dynamicip.py)|Updates server ip in qlstats admin panel before game starts. Useful for servers with dynamic ip address.|eugene
-[`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherf*cker, do you speak it? (also added "Denied!" from Q3)|x0rnn
+[`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherf*cker, do you speak it? (also added "Denied!" from Q3 and stfu.wav)|x0rnn
 [`funlimit`](https://github.com/dsverdlo/minqlx-plugins/blob/master/funlimit.py)|Automatically disables fun(.py) sounds during a match/rounds.|iouonegirl
 [`gauntonly`](https://github.com/dsverdlo/minqlx-plugins/blob/master/gauntonly.py)|If a CA round goes to 1vX, gauntlet-only mode is activated.|iouonegirl
 [`intermission`](https://github.com/roasticle/minqlx-plugins/blob/master/intermission.py)|Triggers a sound/music at each game end.|roast
