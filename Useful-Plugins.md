@@ -51,6 +51,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`specs`](https://github.com/x0rnn/minqlx-plugins/blob/master/specs.py)|List players spectating you.|x0rnn
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Also looks up urban definitions.|iouonegirl
 [`uneventeams`](https://github.com/mattiZed/minqlx-plugins/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team.|mattiZed
+[`urltitle`](https://github.com/x0rnn/minqlx-plugins/blob/master/urltitle.py)|Prints the title of a website/youtube link, etc. posted in chat.|x0rnn
 [`vote`](https://github.com/x0rnn/minqlx-plugins/blob/master/vote.py)|Adds some more callvotes, such as PQL/VQL, LG damage 6/7, etc. Tailored more for duel.|x0rnn
 [`votemanager`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votemanager.py)|Allow minqlx perm3 players to force a vote with a second press of F1/F2.|tjone270
 [`votestats`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votestats.py)|Removes voter anonymity and displays useful map-changing messages for those who missed the vote.|tjone270
