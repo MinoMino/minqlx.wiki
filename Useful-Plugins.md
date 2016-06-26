@@ -47,6 +47,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`railable`](https://github.com/dsverdlo/minqlx-plugins/blob/master/railable.py)|Possibility to show a customizable message on your screen when your health drops below railable.|iouonegirl
 [`ratinglimiter`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ratinglimiter.py)|Prevents players with glicko above/below set limits from playing on the server.|tjone270
 [`referee`](https://github.com/x0rnn/minqlx-plugins/blob/master/referee.py)|Gives referee status to somebody with the password, or one that has been voted referee.|x0rnn
+[`scores`](https://github.com/x0rnn/minqlx-plugins/blob/master/scores.py)|Shows player/team info such as kills, deaths, damage given, damage received, etc. See: http://imgur.com/a/o2E1i|x0rnn
 [`servers`](https://github.com/cstewart90/minqlx-plugins/blob/master/servers.py)|Adds !servers command which shows status of servers.|kanzo
 [`slaphappy`](https://github.com/roasticle/minqlx-plugins/blob/master/slaphappy.py)|Spam slap pesky players!|roast
 [`specs`](https://github.com/x0rnn/minqlx-plugins/blob/master/specs.py)|!specs: list players spectating you; !specwho x: show who x is spectating; !specall: show who every spectator is spectating.|x0rnn
