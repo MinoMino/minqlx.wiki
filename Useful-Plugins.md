@@ -49,6 +49,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`referee`](https://github.com/x0rnn/minqlx-plugins/blob/master/referee.py)|Gives referee status to somebody with the password, or one that has been voted referee.|x0rnn
 [`scores`](https://github.com/x0rnn/minqlx-plugins/blob/master/scores.py)|Shows player/team info such as kills, deaths, damage given, damage received, etc. See: http://imgur.com/a/o2E1i|x0rnn
 [`servers`](https://github.com/cstewart90/minqlx-plugins/blob/master/servers.py)|Adds !servers command which shows status of servers.|kanzo
+[`sets`](https://github.com/dsverdlo/minqlx-plugins/blob/master/sets.py)|Allows players to play some uninterupted duel sets (Bo3, Bo5, ...). Also informs connecting players a set is active.|iouonegirl
 [`slaphappy`](https://github.com/roasticle/minqlx-plugins/blob/master/slaphappy.py)|Spam slap pesky players!|roast
 [`specs`](https://github.com/x0rnn/minqlx-plugins/blob/master/specs.py)|!specs: list players spectating you; !specwho x: show who x is spectating; !specall: show who every spectator is spectating.|x0rnn
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Also looks up urban definitions.|iouonegirl
