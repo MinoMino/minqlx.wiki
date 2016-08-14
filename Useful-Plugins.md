@@ -54,7 +54,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`specs`](https://github.com/x0rnn/minqlx-plugins/blob/master/specs.py)|!specs: list players spectating you; !specwho x: show who x is spectating; !specall: show who every spectator is spectating.|x0rnn
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Also looks up urban definitions.|iouonegirl
 [`tts`](https://github.com/x0rnn/minqlx-plugins/blob/master/tts.py)|Primitive TTS (text-to-speech) system based on arpabet (https://en.wikipedia.org/wiki/Arpabet)|x0rnn
-[`uneventeams`](https://github.com/mattiZed/minqlx-plugins/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team.|mattiZed
+[`uneventeams`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team.|mattiZed
 [`urltitle`](https://github.com/x0rnn/minqlx-plugins/blob/master/urltitle.py)|Prints the title of a website/youtube link, etc. posted in chat.|x0rnn
 [`vote`](https://github.com/x0rnn/minqlx-plugins/blob/master/vote.py)|Adds some more callvotes, such as PQL/VQL, LG damage 6/7, etc. Tailored more for duel.|x0rnn
 [`votemanager`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votemanager.py)|Allow minqlx perm3 players to force a vote with a second press of F1/F2.|tjone270
