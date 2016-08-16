@@ -42,7 +42,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`plugin_updater`](https://github.com/roasticle/minqlx-plugins/blob/master/plugin_updater.py)|Update plugins with support manually or automatically.|roast
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
 [`q3resolver`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/q3resolver.py)|Allows players to /cv map q3dm6/other Q3 map names, and resolves them to QL map names.|tjone270
-[`queue`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/queue.py)|Adds a queue-system to your servers.|Melodeiro
+[`queue`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/queue.py)|2.0 version adds a duel like queue-system to your servers.|Melodeiro
 [`quiet`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/quiet.py)|Prevents players from using /say, /say_team or /tell during matches.|tjone270
 [`railable`](https://github.com/dsverdlo/minqlx-plugins/blob/master/railable.py)|Possibility to show a customizable message on your screen when your health drops below railable.|iouonegirl
 [`ratinglimiter`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ratinglimiter.py)|Prevents players with glicko above/below set limits from playing on the server.|tjone270
@@ -54,7 +54,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`specs`](https://github.com/x0rnn/minqlx-plugins/blob/master/specs.py)|!specs: list players spectating you; !specwho x: show who x is spectating; !specall: show who every spectator is spectating.|x0rnn
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Also looks up urban definitions.|iouonegirl
 [`tts`](https://github.com/x0rnn/minqlx-plugins/blob/master/tts.py)|Primitive TTS (text-to-speech) system based on arpabet (https://en.wikipedia.org/wiki/Arpabet)|x0rnn
-[`uneventeams`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team.|mattiZed
+[`uneventeams`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team. Works for all gametypes.|mattiZed
 [`urltitle`](https://github.com/x0rnn/minqlx-plugins/blob/master/urltitle.py)|Prints the title of a website/youtube link, etc. posted in chat.|x0rnn
 [`vote`](https://github.com/x0rnn/minqlx-plugins/blob/master/vote.py)|Adds some more callvotes, such as PQL/VQL, LG damage 6/7, etc. Tailored more for duel.|x0rnn
 [`votemanager`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votemanager.py)|Allow minqlx perm3 players to force a vote with a second press of F1/F2.|tjone270
