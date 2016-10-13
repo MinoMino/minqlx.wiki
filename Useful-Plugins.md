@@ -32,8 +32,9 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`intermissionlist`](https://github.com/dsverdlo/minqlx-plugins/blob/master/intermission.py)|Loops over a list of music, playing one every match end.|iouonegirl
 [`ips`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ips.py)|Display a list of IP addresses a player has connected with on the current server.|tjone270
 [`killingspree`](https://github.com/x0rnn/minqlx-plugins/blob/master/killingspree.py)|Unreal Tournament announcements for 5/10/15/20/25/30 kills in a row and multi(3)/mega(4)/ultra(5)/monster(6)/ludicrous(7)/holyshit(8) kills done in 3/4 second intervals|x0rnn
-[`midair`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair.py)|Ranks rocket midair kills, "Holy shit" announcer on every midair frag that meets criteria.|x0rnn
+[`listmaps`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/listmaps.py)|Allows players to see a list of maps available on the server.|BarelyMiSSeD
 [`midair_only`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair_only.py)|As above, but changes the gameplay into a rockets-only mode where only midair rockets can kill.|x0rnn
+[`midair`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair.py)|Ranks rocket midair kills, "Holy shit" announcer on every midair frag that meets criteria.|x0rnn
 [`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO/GLICKO-restrictions and spec/slay options for uneven teams. Now works for all gametypes! Shows Ready-up reminders! Autoshuffle + balance option.|iouonegirl
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
@@ -41,6 +42,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`onjoin`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/onjoin.py)|Displays a saved message from a player when they connect to a server.|tjone270
 [`player_info`](https://github.com/dsverdlo/minqlx-plugins/blob/master/player_info.py)|Displays info about players (optional upon connect). Show stats of people 'below' the scoreboard in large matches. Warn/ban players with deactivated qlstats accounts.|iouonegirl
 [`plugin_updater`](https://github.com/roasticle/minqlx-plugins/blob/master/plugin_updater.py)|Update plugins with support manually or automatically.|roast
+[`protect`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/protect.py)|Protect players from being callvote kicked from the server and more.|BarelyMiSSeD
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
 [`q3resolver`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/q3resolver.py)|Allows players to /cv map q3dm6/other Q3 map names, and resolves them to QL map names.|tjone270
 [`queue`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/queue.py)|2.0 version adds a duel like queue-system to your servers.|Melodeiro
@@ -63,8 +65,6 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`votestats`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votestats.py)|Removes voter anonymity and displays useful map-changing messages for those who missed the vote.|tjone270
 [`warn`](https://github.com/x0rnn/minqlx-plugins/blob/master/warn.py)|Warn a player for misbehaving. X strikes and you're out (banned)!|x0rnn
 [`weather`](https://github.com/roasticle/minqlx-plugins/blob/master/weather.py)|Check weather and forecast in-game!|roast
-[`protect`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/protect.py)|Protect players from being callvote kicked from the server and more.|BarelyMiSSeD
-[`listmaps`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/listmaps.py)|Allows players to see a list of maps available on the server.|BarelyMiSSeD
 
 ### Got a problem with a plugin here?
 You can often find the authors of these plugins on [#minqlbot @ Quakenet](http://webchat.quakenet.org/?channels=minqlbot), but you can also open an issue on their repository if you have a GitHub account.
