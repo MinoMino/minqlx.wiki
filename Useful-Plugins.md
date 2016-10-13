@@ -33,8 +33,8 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`ips`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ips.py)|Display a list of IP addresses a player has connected with on the current server.|tjone270
 [`killingspree`](https://github.com/x0rnn/minqlx-plugins/blob/master/killingspree.py)|Unreal Tournament announcements for 5/10/15/20/25/30 kills in a row and multi(3)/mega(4)/ultra(5)/monster(6)/ludicrous(7)/holyshit(8) kills done in 3/4 second intervals|x0rnn
 [`listmaps`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/listmaps.py)|Allows players to see a list of maps available on the server.|BarelyMiSSeD
-[`midair_only`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair_only.py)|As above, but changes the gameplay into a rockets-only mode where only midair rockets can kill.|x0rnn
 [`midair`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair.py)|Ranks rocket midair kills, "Holy shit" announcer on every midair frag that meets criteria.|x0rnn
+[`midair_only`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair_only.py)|As above, but changes the gameplay into a rockets-only mode where only midair rockets can kill.|x0rnn
 [`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO/GLICKO-restrictions and spec/slay options for uneven teams. Now works for all gametypes! Shows Ready-up reminders! Autoshuffle + balance option.|iouonegirl
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
