@@ -63,6 +63,8 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`votestats`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votestats.py)|Removes voter anonymity and displays useful map-changing messages for those who missed the vote.|tjone270
 [`warn`](https://github.com/x0rnn/minqlx-plugins/blob/master/warn.py)|Warn a player for misbehaving. X strikes and you're out (banned)!|x0rnn
 [`weather`](https://github.com/roasticle/minqlx-plugins/blob/master/weather.py)|Check weather and forecast in-game!|roast
+[`protect`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/protect.py)|Protect players from being callvote kicked from the server and more.|BarelyMiSSeD
+[`listmaps`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/listmaps.py)|Allows players to see a list of maps available on the server.|BarelyMiSSeD
 
 ### Got a problem with a plugin here?
 You can often find the authors of these plugins on [#minqlbot @ Quakenet](http://webchat.quakenet.org/?channels=minqlbot), but you can also open an issue on their repository if you have a GitHub account.
