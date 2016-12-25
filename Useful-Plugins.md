@@ -58,6 +58,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`spec999`](https://github.com/x0rnn/minqlx-plugins/blob/master/spec999.py)|!spec999, move players with 999 ping to spectator mode.|x0rnn
 [`specprotect`](https://github.com/dsverdlo/minqlx-plugins/blob/master/specprotect.py)|Protect spectators from receiving a kick callvote.|iouonegirl
 [`specs`](https://github.com/x0rnn/minqlx-plugins/blob/master/specs.py)|!specs: list players spectating you; !specwho x: show who x is spectating; !specall: show who every spectator is spectating.|x0rnn
+[`titlerank`](https://github.com/x0rnn/minqlx-plugins/blob/master/titlerank.py)|Gives a player a title rank and is welcomed as such when the player joins the server.|x0rnn
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Also looks up urban definitions.|iouonegirl
 [`tts`](https://github.com/x0rnn/minqlx-plugins/blob/master/tts.py)|Primitive TTS (text-to-speech) system based on arpabet (https://en.wikipedia.org/wiki/Arpabet)|x0rnn
 [`uneventeams`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team. Works for all gametypes. For non-round based gametypes use with the queue.py plugin.|mattiZed
