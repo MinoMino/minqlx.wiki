@@ -28,6 +28,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherf*cker, do you speak it? (also added "Denied!" from Q3 and stfu.wav)|x0rnn
 [`funlimit`](https://github.com/dsverdlo/minqlx-plugins/blob/master/funlimit.py)|Automatically disables fun(.py) sounds during a match/rounds.|iouonegirl
 [`gauntonly`](https://github.com/dsverdlo/minqlx-plugins/blob/master/gauntonly.py)|If a CA round goes to 1vX, gauntlet-only mode is activated.|iouonegirl
+[`gravityfixer`](https://github.com/roasticle/minqlx-plugins/blob/master/gravityfixer.py)|restores gravity to normal after maps with custom gravity|roast
 [`gungames`](https://github.com/roasticle/minqlx-plugins/blob/master/gungames.py)|custom voting triggers for gungames factories|roast
 [`handicap`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/handicap.py)|Adds auto handicaping of high level players to the server. Useful if you want to open up the server to everyone without getting destroyed.|BarelyMiSSeD
 [`intermission`](https://github.com/dsverdlo/minqlx-plugins/blob/master/intermission.py)|Loops over a list of music, playing one every match end.|iouonegirl
