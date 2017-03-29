@@ -62,7 +62,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`stats`](https://github.com/x0rnn/minqlx-plugins/blob/master/stats.py)|Show some simple kill stats: kills, deaths, k/d ratio, kills per minute.|x0rnn
 [`titlerank`](https://github.com/x0rnn/minqlx-plugins/blob/master/titlerank.py)|Gives a player a title rank and is welcomed as such when the player joins the server.|x0rnn
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Also looks up urban definitions.|iouonegirl
-[`tts`](https://github.com/x0rnn/minqlx-plugins/blob/master/tts.py)|Primitive TTS (text-to-speech) system based on arpabet (https://en.wikipedia.org/wiki/Arpabet)|x0rnn
+[`tts`](https://github.com/x0rnn/minqlx-plugins/blob/master/tts.py)|Primitive TTS (text-to-speech) system based on arpabet (https://en.wikipedia.org/wiki/Arpabet) |x0rnn
 [`uneventeams`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team. Works for all gametypes. For non-round based gametypes use with the queue.py plugin.|mattiZed
 [`urltitle`](https://github.com/x0rnn/minqlx-plugins/blob/master/urltitle.py)|Prints the title of a website/youtube link, etc. posted in chat.|x0rnn
 [`vote`](https://github.com/x0rnn/minqlx-plugins/blob/master/vote.py)|Adds some more callvotes, such as PQL/VQL, LG damage 6/7, etc. Tailored more for duel.|x0rnn
