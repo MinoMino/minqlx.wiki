@@ -52,7 +52,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`railable`](https://github.com/dsverdlo/minqlx-plugins/blob/master/railable.py)|Possibility to show a customizable message on your screen when your health drops below railable.|iouonegirl
 [`ratinglimiter`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ratinglimiter.py)|Prevents players with glicko above/below set limits from playing on the server.|tjone270
 [`referee`](https://github.com/x0rnn/minqlx-plugins/blob/master/referee.py)|Gives referee status to somebody with the password, or one that has been voted referee.|x0rnn
-[`scores`](https://github.com/x0rnn/minqlx-plugins/blob/master/scores.py)|Shows player/team info such as kills, deaths, damage given, damage received, elos, average team elo, etc. See: http://imgur.com/a/s2suj|x0rnn
+[`scores`](https://github.com/x0rnn/minqlx-plugins/blob/master/scores.py)|Shows player/team info such as kills, deaths, damage given, damage received, elos, average team elo, etc. See: http://imgur.com/a/s2suj.|x0rnn
 [`servers`](https://github.com/cstewart90/minqlx-plugins/blob/master/servers.py)|Adds !servers command which shows status of servers.|kanzo
 [`sets`](https://github.com/dsverdlo/minqlx-plugins/blob/master/sets.py)|Allows players to play some uninterupted duel sets (Bo3, Bo5, ...). Also informs connecting players a set is active.|iouonegirl
 [`slaphappy`](https://github.com/roasticle/minqlx-plugins/blob/master/slaphappy.py)|Spam slap pesky players!|roast
