@@ -45,6 +45,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
 [`nextmap`](https://github.com/roasticle/minqlx-plugins/blob/master/nextmap.py)|Announce nextmap and fix nextmap repeats.|roast
 [`onjoin`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/onjoin.py)|Displays a saved message from a player when they connect to a server.|tjone270
+[`permaban`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/permaban.py)|Permanently bans players thoroughly, cross-referencing Steam IDs over IPs.|tjone270
 [`player_info`](https://github.com/dsverdlo/minqlx-plugins/blob/master/player_info.py)|Displays info about players (optional upon connect). Show stats of people 'below' the scoreboard in large matches. Warn/ban players with deactivated qlstats accounts.|iouonegirl
 [`protect`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/protect.py)|Protect players from being callvote kicked from the server and more.|BarelyMiSSeD
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
