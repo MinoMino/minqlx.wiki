@@ -24,7 +24,8 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`custom_votes`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)|Adds extra vote functionality to your servers.|tjone270
 [`disable_commands`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/disabled_commands.py)|Disable commands and display a message when a disabled command is run.|tjone270
 [`disable_votes`](https://github.com/dsverdlo/minqlx-plugins/blob/master/disable_votes.py)|Disable votes during a match.|iouonegirl
-[`duke`](https://github.com/roasticle/minqlx-plugins/blob/master/duke.py)|Duke Nukem sound triggers.|roast
+[`discordbot`](https://github.com/roasticle/minqlx-plugins/blob/master/discordbot.py)|Output game stats and connect links to your Discord server!|roast
+[`duke`](https://github.com/roasticle/minqlx-plugins/blob/master/duke.py)|Duke Nukem sound triggers!|roast
 [`dynamicip`](https://github.com/em92/dynamicip/blob/master/dynamicip.py)|Updates server ip in qlstats admin panel before game starts. Useful for servers with dynamic ip address.|eugene
 [`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherf*cker, do you speak it? (also added "Denied!" from Q3 and stfu.wav)|x0rnn
 [`funlimit`](https://github.com/dsverdlo/minqlx-plugins/blob/master/funlimit.py)|Automatically disables fun(.py) sounds during a match/rounds.|iouonegirl
