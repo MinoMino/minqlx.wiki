@@ -41,6 +41,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`mapoo`](https://github.com/roasticle/minqlx-plugins/blob/master/mapoo.py)|allows multiple mappool files that change automatically based on player number|roast
 [`midair`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair.py)|Ranks rocket midair kills, "Holy shit" announcer on every midair frag that meets criteria.|x0rnn
 [`midair_only`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair_only.py)|As above, but changes the gameplay into a rockets-only mode where only midair rockets can kill.|x0rnn
+[`motd`](https://github.com/roasticle/minqlx-plugins/blob/master/motd.py)|A replacement motd plugin that allows multiple motd/welcome sounds.|roast
 [`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO/GLICKO-restrictions and spec/slay options for uneven teams. Now works for all gametypes! Shows Ready-up reminders! Autoshuffle + balance option.|iouonegirl
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
