@@ -27,7 +27,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`discordbot`](https://github.com/roasticle/minqlx-plugins/blob/master/discordbot.py)|Output game stats, connect links to your Discord server. Can also optionally send game chat to Discord.|roast
 [`duke`](https://github.com/roasticle/minqlx-plugins/blob/master/duke.py)|Duke Nukem sound triggers!|roast
 [`dynamicip`](https://github.com/em92/dynamicip/blob/master/dynamicip.py)|Updates server ip in qlstats admin panel before game starts. Useful for servers with dynamic ip address.|eugene
-[`endstats`](https://raw.githubusercontent.com/roasticle/minqlx-plugins/master/endstats.py)|various stats given at end of game in chat|roast
+[`endstats`](https://raw.githubusercontent.com/roasticle/minqlx-plugins/master/endstats.py)|various stat awards given at end of game|roast
 [`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherf*cker, do you speak it? (also added "Denied!" from Q3 and stfu.wav)|x0rnn
 [`funlimit`](https://github.com/dsverdlo/minqlx-plugins/blob/master/funlimit.py)|Automatically disables fun(.py) sounds during a match/rounds.|iouonegirl
 [`gauntonly`](https://github.com/dsverdlo/minqlx-plugins/blob/master/gauntonly.py)|If a CA round goes to 1vX, gauntlet-only mode is activated.|iouonegirl
@@ -76,6 +76,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`votemanager`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votemanager.py)|Allow minqlx perm3 players to force a vote with a second press of F1/F2.|tjone270
 [`votestats`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/votestats.py)|Removes voter anonymity and displays useful map-changing messages for those who missed the vote.|tjone270
 [`warn`](https://github.com/x0rnn/minqlx-plugins/blob/master/warn.py)|Warn a player for misbehaving. X strikes and you're out (banned)!|x0rnn
+[`weaponspawnfixer`](https://github.com/roasticle/minqlx-plugins/blob/master/weaponspawnfixer.py)|override map-forced weapon spawn times|roast
 [`weather`](https://github.com/roasticle/minqlx-plugins/blob/master/weather.py)|Check weather and forecast in-game!|roast
 
 ### Got a problem with a plugin here?
