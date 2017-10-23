@@ -35,6 +35,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`gungames`](https://github.com/roasticle/minqlx-plugins/blob/master/gungames.py)|custom voting triggers for gungames factories|roast
 [`handicap`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/handicap.py)|Adds auto handicaping of high level players to the server. Useful if you want to open up the server to everyone without getting destroyed.|BarelyMiSSeD
 [`intermission`](https://github.com/dsverdlo/minqlx-plugins/blob/master/intermission.py)|Loops over a list of music, playing one every match end.|iouonegirl
+[`intermissionplus`](https://raw.githubusercontent.com/roasticle/minqlx-plugins/master/intermissionplus.py)|Allow players to set custom victory songs (in addition to normal intermission functionality).|roast
 [`ips`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/ips.py)|Display a list of IP addresses a player has connected with on the current server.|tjone270
 [`kamikaze_clanarena`](https://github.com/em92/kamikaze-clanarena/blob/master/kamikaze_clanarena.py)|Enables kamikaze in clan arena gametype. See [details](https://github.com/em92/kamikaze-clanarena)|eugene
 [`killingspree`](https://github.com/x0rnn/minqlx-plugins/blob/master/killingspree.py)|Unreal Tournament announcements for 5/10/15/20/25/30 kills in a row and multi(3)/mega(4)/ultra(5)/monster(6)/ludicrous(7)/holyshit(8) kills done in 3/4 second intervals|x0rnn
