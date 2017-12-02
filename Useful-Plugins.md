@@ -48,6 +48,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
 [`nextmap`](https://github.com/roasticle/minqlx-plugins/blob/master/nextmap.py)|Announce nextmap and fix nextmap repeats.|roast
+[`nospec`](https://github.com/admafi/Quake-Live-Teamrace/blob/master/minqlx-plugins/nospec.py)|Prevent's people with no permissions from spectating while the match is running.|admafi
 [`onjoin`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/onjoin.py)|Displays a saved message from a player when they connect to a server.|tjone270
 [`permaban`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/permaban.py)|Permanently bans players thoroughly, cross-referencing Steam IDs over IPs.|tjone270
 [`player_info`](https://github.com/dsverdlo/minqlx-plugins/blob/master/player_info.py)|Displays info about players (optional upon connect). Show stats of people 'below' the scoreboard in large matches. Warn/ban players with deactivated qlstats accounts.|iouonegirl
