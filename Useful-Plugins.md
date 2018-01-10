@@ -27,7 +27,6 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`discordbot`](https://github.com/roasticle/minqlx-plugins/blob/master/discordbot.py)|Output game stats, connect links to your Discord server. Can also optionally send game chat to Discord.|roast
 [`duke`](https://github.com/roasticle/minqlx-plugins/blob/master/duke.py)|Duke Nukem sound triggers!|roast
 [`dynamicip`](https://github.com/em92/dynamicip/blob/master/dynamicip.py)|Updates server ip in qlstats admin panel before game starts. Useful for servers with dynamic ip address.|eugene
-[`endstats`](https://raw.githubusercontent.com/roasticle/minqlx-plugins/master/endstats.py)|various stat awards given at end of game|roast
 [`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherf*cker, do you speak it? (also added "Denied!" from Q3 and stfu.wav)|x0rnn
 [`funlimit`](https://github.com/dsverdlo/minqlx-plugins/blob/master/funlimit.py)|Automatically disables fun(.py) sounds during a match/rounds.|iouonegirl
 [`gauntonly`](https://github.com/dsverdlo/minqlx-plugins/blob/master/gauntonly.py)|If a CA round goes to 1vX, gauntlet-only mode is activated.|iouonegirl
@@ -72,6 +71,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`titlerank`](https://github.com/x0rnn/minqlx-plugins/blob/master/titlerank.py)|Gives a player a title rank and is welcomed as such when the player joins the server.|x0rnn
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Also looks up urban definitions.|iouonegirl
 [`tts`](https://github.com/x0rnn/minqlx-plugins/blob/master/tts.py)|Primitive TTS (text-to-speech) system based on arpabet (https://en.wikipedia.org/wiki/Arpabet) |x0rnn
+[`uberstats`](https://raw.githubusercontent.com/roasticle/minqlx-plugins/master/uberstats.py)|various stats/awards given during and end game|roast
 [`uneventeams`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/uneventeams.py)|Punishes the player with the least amount of playtime on the bigger team. Works for all gametypes. For non-round based gametypes use with the queue.py plugin.|mattiZed
 [`urltitle`](https://github.com/x0rnn/minqlx-plugins/blob/master/urltitle.py)|Prints the title of a website/youtube link, etc. posted in chat.|x0rnn
 [`vote`](https://github.com/x0rnn/minqlx-plugins/blob/master/vote.py)|Adds some more callvotes, such as PQL/VQL, LG damage 6/7, etc. Tailored more for duel.|x0rnn
