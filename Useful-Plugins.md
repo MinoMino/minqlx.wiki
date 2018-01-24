@@ -9,6 +9,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`afk`](https://github.com/dsverdlo/minqlx-plugins/blob/master/afk.py)|Detect AFK people and place them in spectator (after a warning).|iouonegirl
 [`aliases`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/aliases.py)|Display a list of names a player has played under on the current server.|tjone270
 [`anti_rape`](https://github.com/dsverdlo/minqlx-plugins/blob/master/anti_rape.py)|Detects 'rapers' in team-games and gives them appropriate handicaps.|iouonegirl
+[`anti_rebalance`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/auto_rebalance.py)|Extension to the balance plugin that automatically rebalances two new joiners for better team averages, and invokes !teams at round end if one team is currently dominating|ShiN0
 [`autorestart`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/autorestart.py)|Automatically restart a server at a certain time if no-one's connected.|tjone270
 [`autospec`](https://github.com/dsverdlo/minqlx-plugins/blob/master/autospec.py)|Detects uneven teams and places person who joined last in spec.|iouonegirl
 [`banvote`](https://github.com/cstewart90/minqlx-plugins/blob/master/banvote.py)|Ban players from voting|kanzo
@@ -46,6 +47,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`motd`](https://github.com/roasticle/minqlx-plugins/blob/master/motd.py)|A replacement motd plugin that allows multiple motd/welcome sounds.|roast
 [`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO/GLICKO-restrictions and spec/slay options for uneven teams. Now works for all gametypes! Shows Ready-up reminders! Autoshuffle + balance option.|iouonegirl
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
+[`mydiscordbot`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/mydiscordbot.py)|Discord integration that allows you to chat between discord and quake live players, with remote administration capabilities.|ShiN0
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
 [`nextmap`](https://github.com/roasticle/minqlx-plugins/blob/master/nextmap.py)|Announce nextmap and fix nextmap repeats.|roast
 [`nospec`](https://github.com/admafi/Quake-Live-Teamrace/blob/master/minqlx-plugins/nospec.py)|Prevent's people with no permissions from spectating while the match is running.|admafi
@@ -70,6 +72,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`specs`](https://github.com/x0rnn/minqlx-plugins/blob/master/specs.py)|!specs: list players spectating you; !specwho x: show who x is spectating; !specall: show who every spectator is spectating.|x0rnn
 [`stats`](https://github.com/x0rnn/minqlx-plugins/blob/master/stats.py)|Show some simple kill stats: kills, deaths, k/d ratio, kills per minute.|x0rnn
 [`sv_fps`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/sv_fps.py)|Allows you to set the game server frame-rate safely.|tjone270
+[`thirtysecwarn`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/thirtysecwarn.py)|Issues a 30 second warning sound 30 seconds before round end, configurable for different voice styles.|ShiN0
 [`titlerank`](https://github.com/x0rnn/minqlx-plugins/blob/master/titlerank.py)|Gives a player a title rank and is welcomed as such when the player joins the server.|x0rnn
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Also looks up urban definitions.|iouonegirl
 [`tts`](https://github.com/x0rnn/minqlx-plugins/blob/master/tts.py)|Primitive TTS (text-to-speech) system based on arpabet (https://en.wikipedia.org/wiki/Arpabet) |x0rnn
