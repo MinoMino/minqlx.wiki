@@ -49,7 +49,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
 [`mydiscordbot`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/mydiscordbot.py)|Discord integration that allows you to chat between discord and quake live players, with remote administration capabilities.|ShiN0
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
-[`myFun`](https://github.com/BarelyMiSSeD/minqlx-plugins/tree/master/myFun)|Play sounds from soundpacks on your server. Replaces fun.py with more features and sounds.|BarelyMiSSeD
+[`myFun`](https://github.com/BarelyMiSSeD/minqlx-plugins/tree/master/myFun)|Play sounds from soundpacks on your server. Replaces fun.py with more features and sounds (can enable/disable chosen soundpacks).|BarelyMiSSeD
 [`nextmap`](https://github.com/roasticle/minqlx-plugins/blob/master/nextmap.py)|Announce nextmap and fix nextmap repeats.|roast
 [`nospec`](https://github.com/admafi/Quake-Live-Teamrace/blob/master/minqlx-plugins/nospec.py)|Prevent's people with no permissions from spectating while the match is running.|admafi
 [`onjoin`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/onjoin.py)|Displays a saved message from a player when they connect to a server.|tjone270
