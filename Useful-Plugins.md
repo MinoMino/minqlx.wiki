@@ -9,7 +9,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`afk`](https://github.com/dsverdlo/minqlx-plugins/blob/master/afk.py)|Detect AFK people and place them in spectator (after a warning).|iouonegirl
 [`aliases`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/aliases.py)|Display a list of names a player has played under on the current server.|tjone270
 [`anti_rape`](https://github.com/dsverdlo/minqlx-plugins/blob/master/anti_rape.py)|Detects 'rapers' in team-games and gives them appropriate handicaps.|iouonegirl
-[`anti_rebalance`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/auto_rebalance.py)|Extension to the balance plugin that automatically rebalances two new joiners for better team averages, and invokes !teams at round end if one team is currently dominating|ShiN0
+[`auto_rebalance`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/auto_rebalance.py)|Extension to the balance plugin that automatically rebalances two new joiners for better team averages, and invokes !teams at round end if one team is currently dominating|ShiN0
 [`autorestart`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/autorestart.py)|Automatically restart a server at a certain time if no-one's connected.|tjone270
 [`autospec`](https://github.com/dsverdlo/minqlx-plugins/blob/master/autospec.py)|Detects uneven teams and places person who joined last in spec.|iouonegirl
 [`banvote`](https://github.com/cstewart90/minqlx-plugins/blob/master/banvote.py)|Ban players from voting|kanzo
@@ -58,6 +58,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`protect`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/protect.py)|Protect players from being callvote kicked from the server and more.|BarelyMiSSeD
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
 [`q3resolver`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/q3resolver.py)|Allows players to /cv map q3dm6/other Q3 map names, and resolves them to QL map names.|tjone270
+[`qlstats_privacy_policy`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/qlstats_privacy_policy.py)|enforces players have set qlstats privacy policy settings before they are able to play.|ShiN0
 [`queue`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/queue.py)|2.0 version adds a duel like queue-system to your servers.|Melodeiro
 [`quiet`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/quiet.py)|Prevents players from using /say, /say_team or /tell during matches.|tjone270
 [`ragespec`](https://github.com/roasticle/minqlx-plugins/blob/master/ragespec.py)|!ragespec to...ragespec!|roast
