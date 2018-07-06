@@ -24,6 +24,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`commlink`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/commlink.py)|Provides an inter-server communication system for a group of servers.|tjone270
 [`crash`](https://github.com/roasticle/minqlx-plugins/blob/master/crash.py)| !crash for random crash noob intro sounds :D|roast
 [`custom_votes`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)|Adds extra vote functionality to your servers.|tjone270
+[`custom_modes_vote`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/custom_modes_vote.py)|Adds extra game modes like PQL to your servers.|ShiN0
 [`disable_commands`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/disabled_commands.py)|Disable commands and display a message when a disabled command is run.|tjone270
 [`disable_votes`](https://github.com/dsverdlo/minqlx-plugins/blob/master/disable_votes.py)|Disable votes during a match.|iouonegirl
 [`discordbot`](https://github.com/roasticle/minqlx-plugins/blob/master/discordbot.py)|Output game stats, connect links to your Discord server. Can also optionally send game chat to Discord.|roast
