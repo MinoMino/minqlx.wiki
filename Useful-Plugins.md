@@ -21,6 +21,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`checkplayers`](https://github.com/cstewart90/minqlx-plugins/blob/master/checkplayers.py)|List all players with permission>=1, banned, leaver-banned, leaver-warned, and silenced players. Based on x0rnn's checkplayers but completely rewritten to use scan_iter and output as a table. Also fixes player disconnect on large output, irc flooding and other issues.|kanzo
 [`cleverbot`](https://github.com/cstewart90/minqlx-plugins/blob/master/cleverbot.py)|Talk to cleverbot using !chat and it will respond.|kanzo
 [`coinprice`](https://github.com/x0rnn/minqlx-plugins/blob/master/coinprice.py)|Check bitcoin/ethereum/litecoin price (!btc, !eth, !ltc or !bitcoin, !ethereum, !litecoin).|x0rnn
+[`commands`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/commands.py)|Lists minqlx commands available on the server.|BarelyMiSSeD
 [`commlink`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/commlink.py)|Provides an inter-server communication system for a group of servers.|tjone270
 [`crash`](https://github.com/roasticle/minqlx-plugins/blob/master/crash.py)| !crash for random crash noob intro sounds :D|roast
 [`custom_votes`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)|Adds extra vote functionality to your servers.|tjone270
