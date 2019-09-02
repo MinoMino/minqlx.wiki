@@ -45,6 +45,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`kamikaze_clanarena`](https://github.com/em92/kamikaze-clanarena/blob/master/kamikaze_clanarena.py)|Enables kamikaze in clan arena gametype. See [details](https://github.com/em92/kamikaze-clanarena)|eugene
 [`killingspree`](https://github.com/x0rnn/minqlx-plugins/blob/master/killingspree.py)|Unreal Tournament announcements for 5/10/15/20/25/30 kills in a row and multi(3)/mega(4)/ultra(5)/monster(6)/ludicrous(7)/holyshit(8) kills done in 3/4 second intervals|x0rnn
 [`listmaps`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/listmaps.py)|Allows players to see a list of maps available on the server.|BarelyMiSSeD
+[`map_config`](https://github.com/em92/ad_hacks/blob/master/minqlx-plugins/map_config.py)|Loads config file depending on running map|eugene
 [`mapoo`](https://github.com/roasticle/minqlx-plugins/blob/master/mapoo.py)|allows multiple mappool files that change automatically based on player number|roast
 [`midair`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair.py)|Ranks rocket midair kills, "Holy shit" announcer on every midair frag that meets criteria.|x0rnn
 [`midair_only`](https://github.com/x0rnn/minqlx-plugins/blob/master/midair_only.py)|As above, but changes the gameplay into a rockets-only mode where only midair rockets can kill.|x0rnn
