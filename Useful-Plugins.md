@@ -35,6 +35,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`fastvotes`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/fastvotes.py)|Speeds up vote pass/fail with various options, i.e. based upon a difference threshold between the pass or fail.|ShiN0
 [`frag_stats`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/frag_stats.py)|Statistics of reaped soulz and reaper of your soulz per map as well as overall|ShiN0
 [`funlimit`](https://github.com/dsverdlo/minqlx-plugins/blob/master/funlimit.py)|Automatically disables fun(.py) sounds during a match/rounds.|iouonegirl
+[`funstuff`](https://raw.githubusercontent.com/roasticle/minqlx-plugins/master/funstuff.py)| various fun vote functions - includes slaphappy, hulk, gay, rename, purgatory and kill|roast
 [`gauntonly`](https://github.com/dsverdlo/minqlx-plugins/blob/master/gauntonly.py)|If a CA round goes to 1vX, gauntlet-only mode is activated.|iouonegirl
 [`gravityfixer`](https://github.com/roasticle/minqlx-plugins/blob/master/gravityfixer.py)|restores gravity to normal after maps with custom gravity|roast
 [`gungames`](https://github.com/roasticle/minqlx-plugins/blob/master/gungames.py)|custom voting triggers for gungames factories|roast
@@ -73,7 +74,6 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`scores`](https://github.com/x0rnn/minqlx-plugins/blob/master/scores.py)|Shows player/team info such as kills, deaths, damage given, damage received, elos, average team elo, etc. See: http://imgur.com/a/s2suj |x0rnn
 [`servers`](https://github.com/cstewart90/minqlx-plugins/blob/master/servers.py)|Adds !servers command which shows status of servers.|kanzo
 [`sets`](https://github.com/dsverdlo/minqlx-plugins/blob/master/sets.py)|Allows players to play some uninterupted duel sets (Bo3, Bo5, ...). Also informs connecting players a set is active.|iouonegirl
-[`slaphappy`](https://github.com/roasticle/minqlx-plugins/blob/master/slaphappy.py)|Spam slap pesky players!|roast
 [`spec999`](https://github.com/x0rnn/minqlx-plugins/blob/master/spec999.py)|!spec999, move players with 999 ping to spectator mode.|x0rnn
 [`specprotect`](https://github.com/dsverdlo/minqlx-plugins/blob/master/specprotect.py)|Protect spectators from receiving a kick callvote.|iouonegirl
 [`specs`](https://github.com/x0rnn/minqlx-plugins/blob/master/specs.py)|!specs: list players spectating you; !specwho x: show who x is spectating; !specall: show who every spectator is spectating.|x0rnn
