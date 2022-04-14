@@ -10,6 +10,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`aliases`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/aliases.py)|Display a list of names a player has played under on the current server.|tjone270
 [`anti_rape`](https://github.com/dsverdlo/minqlx-plugins/blob/master/anti_rape.py)|Detects 'rapers' in team-games and gives them appropriate handicaps.|iouonegirl
 [`auto_rebalance`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/auto_rebalance.py)|Extension to the balance plugin that automatically rebalances two new joiners for better team averages, and invokes !teams at round end if one team is currently dominating|ShiN0
+[`autoready`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/autoready.py)|automatically ready up the game after a configurable time has passed with some centerprinted announcement once a certain amount of minimum players on the server has been reached.|ShiN0
 [`autorestart`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/autorestart.py)|Automatically restart a server at a certain time if no-one's connected.|tjone270
 [`autospec`](https://github.com/dsverdlo/minqlx-plugins/blob/master/autospec.py)|Detects uneven teams and places person who joined last in spec.|iouonegirl
 [`banvote`](https://github.com/cstewart90/minqlx-plugins/blob/master/banvote.py)|Ban players from voting|kanzo
