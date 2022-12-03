@@ -9,8 +9,8 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`afk`](https://github.com/dsverdlo/minqlx-plugins/blob/master/afk.py)|Detect AFK people and place them in spectator (after a warning).|iouonegirl
 [`aliases`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/aliases.py)|Display a list of names a player has played under on the current server.|tjone270
 [`anti_rape`](https://github.com/dsverdlo/minqlx-plugins/blob/master/anti_rape.py)|Detects 'rapers' in team-games and gives them appropriate handicaps.|iouonegirl
-[`auto_rebalance`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/auto_rebalance.py)|Extension to the balance plugin that automatically rebalances two new joiners for better team averages, and invokes !teams at round end if one team is currently dominating|ShiN0
-[`autoready`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/autoready.py)|automatically ready up the game after a configurable time has passed with some centerprinted announcement once a certain amount of minimum players on the server has been reached.|ShiN0
+[`auto_rebalance`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/auto_rebalance.py)|Extension to the balance plugin that automatically rebalances two new joiners for better team averages, and invokes !teams at round end if one team is currently dominating|ShiN0
+[`autoready`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/autoready.py)|automatically ready up the game after a configurable time has passed with some centerprinted announcement once a certain amount of minimum players on the server has been reached.|ShiN0
 [`autorestart`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/autorestart.py)|Automatically restart a server at a certain time if no-one's connected.|tjone270
 [`autospec`](https://github.com/dsverdlo/minqlx-plugins/blob/master/autospec.py)|Detects uneven teams and places person who joined last in spec.|iouonegirl
 [`banvote`](https://github.com/cstewart90/minqlx-plugins/blob/master/banvote.py)|Ban players from voting|kanzo
@@ -25,16 +25,16 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`commlink`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/commlink.py)|Provides an inter-server communication system for a group of servers.|tjone270
 [`crash`](https://github.com/roasticle/minqlx-plugins/blob/master/crash.py)| !crash for random crash noob intro sounds :D|roast
 [`custom_votes`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/custom_votes.py)|Adds extra vote functionality to your servers.|tjone270
-[`custom_modes_vote`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/custom_modes_vote.py)|Adds extra game modes like PQL to your servers.|ShiN0
+[`custom_modes_vote`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/custom_modes_vote.py)|Adds extra game modes like PQL to your servers.|ShiN0
 [`disable_commands`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/disabled_commands.py)|Disable commands and display a message when a disabled command is run.|tjone270
 [`disable_votes`](https://github.com/dsverdlo/minqlx-plugins/blob/master/disable_votes.py)|Disable votes during a match.|iouonegirl
 [`discordbot`](https://github.com/roasticle/minqlx-plugins/blob/master/discordbot.py)|Output game stats, connect links to your Discord server. Can also optionally send game chat to Discord.|roast
 [`duke`](https://github.com/roasticle/minqlx-plugins/blob/master/duke.py)|Duke Nukem sound triggers!|roast
 [`dynamicip`](https://github.com/em92/dynamicip/blob/master/dynamicip.py)|Updates server ip in qlstats admin panel before game starts. Useful for servers with dynamic ip address.|eugene
-[`elocheck`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/elocheck.py)|Checks the elos of a player against qlstats and lists their a- and b-elos respectively as well as looking for other connections form the same IPs|ShiN0
+[`elocheck`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/experimental/elocheck.py)|Checks the elos of a player against qlstats and lists their a- and b-elos respectively as well as looking for other connections form the same IPs|ShiN0
 [`english`](https://github.com/x0rnn/minqlx-plugins/blob/master/english.py)|English motherf*cker, do you speak it? (also added "Denied!" from Q3 and stfu.wav)|x0rnn
-[`fastvotes`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/fastvotes.py)|Speeds up vote pass/fail with various options, i.e. based upon a difference threshold between the pass or fail.|ShiN0
-[`frag_stats`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/frag_stats.py)|Statistics of reaped soulz and reaper of your soulz per map as well as overall|ShiN0
+[`fastvotes`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/fastvotes.py)|Speeds up vote pass/fail with various options, i.e. based upon a difference threshold between the pass or fail.|ShiN0
+[`frag_stats`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/frag_stats.py)|Statistics of reaped soulz and reaper of your soulz per map as well as overall|ShiN0
 [`funlimit`](https://github.com/dsverdlo/minqlx-plugins/blob/master/funlimit.py)|Automatically disables fun(.py) sounds during a match/rounds.|iouonegirl
 [`funstuff`](https://raw.githubusercontent.com/roasticle/minqlx-plugins/master/funstuff.py)| various fun vote functions - includes slaphappy, hulk, gay, rename, purgatory and kill|roast
 [`gauntonly`](https://github.com/dsverdlo/minqlx-plugins/blob/master/gauntonly.py)|If a CA round goes to 1vX, gauntlet-only mode is activated.|iouonegirl
@@ -54,7 +54,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`motd`](https://github.com/roasticle/minqlx-plugins/blob/master/motd.py)|A replacement motd plugin that allows multiple motd/welcome sounds.|roast
 [`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO/GLICKO-restrictions and spec/slay options for uneven teams. Now works for all gametypes! Shows Ready-up reminders! Autoshuffle + balance option.|iouonegirl
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
-[`mydiscordbot`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/mydiscordbot.py)|Discord integration that allows you to chat between discord and quake live players, with remote administration capabilities.|ShiN0
+[`mydiscordbot`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/mydiscordbot.py)|Discord integration that allows you to chat between discord and quake live players, with remote administration capabilities.|ShiN0
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
 [`myFun`](https://github.com/BarelyMiSSeD/minqlx-plugins/tree/master/myFun)|Play sounds from soundpacks on your server. Replaces fun.py with more features and sounds (can enable/disable chosen soundpacks).|BarelyMiSSeD
 [`nextmap`](https://github.com/roasticle/minqlx-plugins/blob/master/nextmap.py)|Announce nextmap and fix nextmap repeats.|roast
@@ -65,7 +65,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`protect`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/protect.py)|Protect players from being callvote kicked from the server and more.|BarelyMiSSeD
 [`pummel`](https://github.com/mattiZed/minqlx-plugins/blob/master/pummel.py)|Adds a Player vs Player tally of successful gauntlet frags.|mattiZed
 [`q3resolver`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/q3resolver.py)|Allows players to /cv map q3dm6/other Q3 map names, and resolves them to QL map names.|tjone270
-[`qlstats_privacy_policy`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/qlstats_privacy_policy.py)|enforces players have set qlstats privacy policy settings before they are able to play.|ShiN0
+[`qlstats_privacy_policy`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/qlstats_privacy_policy.py)|enforces players have set qlstats privacy policy settings before they are able to play.|ShiN0
 [`queue`](https://github.com/Melodeiro/minqlx-plugins_mattiZed/blob/master/queue.py)|2.0 version adds a duel like queue-system to your servers.|Melodeiro
 [`quiet`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/quiet.py)|Prevents players from using /say, /say_team or /tell during matches.|tjone270
 [`ragespec`](https://github.com/roasticle/minqlx-plugins/blob/master/ragespec.py)|!ragespec to...ragespec!|roast
@@ -80,7 +80,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`specs`](https://github.com/x0rnn/minqlx-plugins/blob/master/specs.py)|!specs: list players spectating you; !specwho x: show who x is spectating; !specall: show who every spectator is spectating.|x0rnn
 [`stats`](https://github.com/x0rnn/minqlx-plugins/blob/master/stats.py)|Show some simple kill stats: kills, deaths, k/d ratio, kills per minute.|x0rnn
 [`sv_fps`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/sv_fps.py)|Allows you to set the game server frame-rate safely.|tjone270
-[`thirtysecwarn`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/main/python/thirtysecwarn.py)|Issues a 30 second warning sound 30 seconds before round end, configurable for different voice styles.|ShiN0
+[`thirtysecwarn`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/thirtysecwarn.py)|Issues a 30 second warning sound 30 seconds before round end, configurable for different voice styles.|ShiN0
 [`titlerank`](https://github.com/x0rnn/minqlx-plugins/blob/master/titlerank.py)|Gives a player a title rank and is welcomed as such when the player joins the server.|x0rnn
 [`translate`](https://github.com/dsverdlo/minqlx-plugins/blob/master/translate.py)|Translate words and sentences to other languages! Translate the last things someone said! Also looks up urban definitions.|iouonegirl
 [`tts`](https://github.com/x0rnn/minqlx-plugins/blob/master/tts.py)|Primitive TTS (text-to-speech) system based on arpabet (https://en.wikipedia.org/wiki/Arpabet) |x0rnn
