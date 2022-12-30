@@ -54,7 +54,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`motd`](https://github.com/roasticle/minqlx-plugins/blob/master/motd.py)|A replacement motd plugin that allows multiple motd/welcome sounds.|roast
 [`mybalance`](https://github.com/dsverdlo/minqlx-plugins/blob/master/mybalance.py)|Adds ELO/GLICKO-restrictions and spec/slay options for uneven teams. Now works for all gametypes! Shows Ready-up reminders! Autoshuffle + balance option.|iouonegirl
 [`myban`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myban.py)|Allows you to ban players by name.|iouonegirl
-[`mydiscordbot`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/mydiscordbot.py)|Discord integration that allows you to chat between discord and quake live players, with remote administration capabilities.|ShiN0
+[`mydiscordbot`](https://github.com/mgaertne/minqlx-plugin-tests/blob/master/src/mydiscordbot.py)|Discord integration that allows you to chat between discord and quake live players, with custom extensions supported.|ShiN0
 [`myessentials`](https://github.com/dsverdlo/minqlx-plugins/blob/master/myessentials.py)|Allows to use names in commands like !kick, !red, !spec, ...|iouonegirl
 [`myFun`](https://github.com/BarelyMiSSeD/minqlx-plugins/tree/master/myFun)|Play sounds from soundpacks on your server. Replaces fun.py with more features and sounds (can enable/disable chosen soundpacks).|BarelyMiSSeD
 [`nextmap`](https://github.com/roasticle/minqlx-plugins/blob/master/nextmap.py)|Announce nextmap and fix nextmap repeats.|roast
