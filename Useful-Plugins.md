@@ -14,6 +14,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`autorestart`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/autorestart.py)|Automatically restart a server at a certain time if no-one's connected.|tjone270
 [`autospec`](https://github.com/dsverdlo/minqlx-plugins/blob/master/autospec.py)|Detects uneven teams and places person who joined last in spec.|iouonegirl
 [`banvote`](https://github.com/cstewart90/minqlx-plugins/blob/master/banvote.py)|Ban players from voting|kanzo
+[`bigbrother`](https://github.com/roasticlex/minqlx-plugins-1/blob/master/bigbrother.py)|Automatically censor and return censored chat.|roast
 [`bot_antispec`](https://github.com/roasticle/minqlx-plugins/blob/master/bot_antispec.py)|fixes bug with bot_minplayers and teamsizes lower than player limit that causes bots to spec (kicks them)|roast
 [`botmanager`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/botmanager.py)|Useful bot management plugin, including bot map support checking, automatic evening of teams by adding a bot, bot add/remove commands/votes etc.|tjone270
 [`branding`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/branding.py)|Brands your server with custom text at map loading screen/scoreboard.|tjone270
