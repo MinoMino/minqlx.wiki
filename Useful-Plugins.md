@@ -20,6 +20,7 @@ In order to install these, you can simply click on the links, click on "Raw", co
 [`branding`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/branding.py)|Brands your server with custom text at map loading screen/scoreboard.|tjone270
 [`centerprint`](https://github.com/dsverdlo/minqlx-plugins/blob/master/centerprint.py)|Broadcast important messages on player's screens. Toggle a 'last enemy standing' message.|iouonegirl
 [`changemap`](https://github.com/tjone270/Quake-Live/blob/master/minqlx-plugins/changemap.py)|Changes the map when no-one's connected to the server.|tjone270
+[`chatbot`](https://github.com/roasticlex/minqlx-plugins-1/blob/master/chatbot.py)|Cohere chatbot that responds to user chat|roast
 [`checkplayers`](https://github.com/cstewart90/minqlx-plugins/blob/master/checkplayers.py)|List all players with permission>=1, banned, leaver-banned, leaver-warned, and silenced players. Based on x0rnn's checkplayers but completely rewritten to use scan_iter and output as a table. Also fixes player disconnect on large output, irc flooding and other issues.|kanzo
 [`coinprice`](https://github.com/x0rnn/minqlx-plugins/blob/master/coinprice.py)|Check bitcoin/ethereum/litecoin price (!btc, !eth, !ltc or !bitcoin, !ethereum, !litecoin).|x0rnn
 [`commands`](https://github.com/BarelyMiSSeD/minqlx-plugins/blob/master/commands.py)|Lists minqlx commands available on the server.|BarelyMiSSeD
